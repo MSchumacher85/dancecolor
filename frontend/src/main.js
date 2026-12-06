@@ -1,4 +1,8 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 
-createApp(App).mount('#app')
+const root = document.querySelector('#app')
+createApp(App, {
+  catalogUrl: root.dataset.catalogUrl,
+  calculateUrl: root.dataset.calculateUrl,
+}).mount(root)
